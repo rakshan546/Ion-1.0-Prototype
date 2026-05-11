@@ -1,0 +1,8 @@
+fastapi
+pydantic
+requests
+beautifulsoup4
+langchain
+langchain-community
+uvicorn
+python-multipart
